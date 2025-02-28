@@ -1,11 +1,11 @@
 
-1.      Code readability and formatting
+> 1.      Code readability and formatting
 
 * 	Write comments describing what the code does. This is especially helpful when we encounter errors or when someone is reviewing the code.
 * 	Avoid using an identifier for multiple purposes: Each variable should be given a descriptive and meaningful name indicating the reason behind using it.
 * 	Indentation: Proper indentation is very important to increase the readability of the code. 
 
-2.      Pull requests
+> 2.      Pull requests
 
 * 	Create a pull request at the beginning of  working a issue . For transparency.
 * 	Once you have completed your work , test it first and then notify the group so it can be code reviewed .
@@ -13,7 +13,7 @@
 * 	Only after a code review can a pull request be merged into the staging branch .
 * 	After code  has been merged into the staging branch, test the live website from the staging branch.Then merge to main(production branch)
 
-3.      Commits Messages 
+> 3.      Commits Messages  
 
 The type and description are mandatory, while the scope is optional. The type must be one of the following:
 * 	build: Changes that affect the build system or external dependencies
