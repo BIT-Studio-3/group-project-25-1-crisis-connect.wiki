@@ -1,10 +1,10 @@
 7 March 2025
 
-**What went well in the Sprint?**
+> **What went well in the Sprint?**
 * Task delegation and management
 * Teamwork with remote teammate
 
-**What could be improved ?**
+> **What could be improved ?**
 * Having a proper idea of what we can't and can do ( work for 2 weeks).
 
 **What will we commit to improve in the next Sprint ?**
