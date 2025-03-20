@@ -8,3 +8,23 @@ Having a proper idea of what we can't and can do ( work for 2 weeks).
 
 **What will we commit to improve in the next Sprint ?**
 A more defined scope of sprint plan- what is required to complete the task 
+
+21 March 2025
+
+**What went well in the Sprint?**
+* Task delegation and management
+
+**What could be improved ?**
+* Having a proper idea of what we can't and can do
+* Having proper communication
+* Git-hub issues description
+* Requesting for pull-review on time
+* Staying healthy
+* Having a proper pull-request(Not merging to the main and merging to the staging)
+
+**What will we commit to improve in the next Sprint ?**
+* A more defined scope of sprint plan- what is required to complete the task 
+* Having proper communication
+* Git-hub issues description
+* Pull requests
+* Meeting schedule 
