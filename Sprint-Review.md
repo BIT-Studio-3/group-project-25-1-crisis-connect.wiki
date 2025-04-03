@@ -45,3 +45,24 @@ Svelte 5 migration.
 
 How did the work align with the original scope?
 * Worked out well but had issues with being sick and not merging to the staging before the dead-line.
+
+
+**4 April 2025**
+1. What was the goal of the sprint?
+Set up backend(Damage API, Hazzard API, Login) and respective forms
+Fixed styling for the login page with the new style sheet
+Created the Hazard Form
+Created the Damage report form
+Created backend set up
+Created Hazard API
+Created Damage API
+
+What have we not completed this sprint
+Offline file download(technical difficulties)
+Login API(only just learnt how to set up a login in app dev)
+
+
+What challenges did we encounter
+API errors
+Time management(errors happened last minute)/not up to date with relevant information from app dev
+Technical difficulties
