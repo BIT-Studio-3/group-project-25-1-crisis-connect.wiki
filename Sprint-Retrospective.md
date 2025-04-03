@@ -4,7 +4,7 @@
 * Task delegation and management
 * Teamwork with remote teammate
 
-> **What could be improved ?**
+> **What could be improved?**
 * Having a proper idea of what we can't and can do ( work for 2 weeks).
 
 > **What will we commit to improve in the next Sprint ?**
@@ -15,7 +15,7 @@
 > **What went well in the Sprint?**
 * Task delegation and management
 
-> **What could be improved ?**
+> **What could be improved?**
 * Having a proper idea of what we can't and can do
 * Having proper communication
 * Git-hub issues description
@@ -23,9 +23,26 @@
 * Staying healthy
 * Having a proper pull-request(Not merging to the main and merging to the staging)
 
-> **What will we commit to improve in the next Sprint ?**
+> **What will we commit to improve in the next Sprint?**
 * A more defined scope of sprint plan- what is required to complete the task 
 * Having proper communication
 * Git-hub issues description
 * Pull requests
 * Meeting schedule 
+
+> **What went well in the Sprint?**
+Communication went very well
+issues have better descriptions and a link to user stories now
+pull requests
+code review
+better task allocation
+Didn't get sick :)
+> **What could be improved?**
+Git hub issues can have better descriptions
+Time management
+Communication
+Code reviews can be more descriptive with what needs to be improved
+> **What will we commit to improve in the next Sprint?**
+Time management
+Opening pull request when you start working on them
+try not to merge your own code the person reviewing should
