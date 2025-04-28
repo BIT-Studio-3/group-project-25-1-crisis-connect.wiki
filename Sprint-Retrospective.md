@@ -46,3 +46,16 @@ Code reviews can be more descriptive with what needs to be improved
 Time management
 Opening pull request when you start working on them
 try not to merge your own code the person reviewing should
+
+28 April 2025
+
+> **What went well in the Sprint?**
+Scope is well written and the issues are well documented now, the team members
+that were available made contact over the break when they could.
+
+> **What could be improved?**
+The flexibility of our scope could be improved, our communication could be 
+improved a little overall.
+
+> **What will we commit to improve in the next Sprint ?**
+Communication, Time management, opening pull requests when we start the task.
