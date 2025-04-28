@@ -66,3 +66,21 @@ What challenges did we encounter
 API errors
 Time management(errors happened last minute)/not up to date with relevant information from app dev
 Technical difficulties
+
+28 April 2025
+
+1. What was the goal of the sprint?
+The goal was to extend our sprint over the holidays so we could get things prepared for
+our real world client meeting 
+
+2. What have we not completed this sprint
+Ran into a bug with login api that needed a teachers help on but couldn't get over holidays.
+Most of the issues are not fully completed as we were all busy over the holidays.
+
+3. What has been done?
+We have added responsiveness to the form pages.
+Fixed the text issues of the form pages.
+Added navigation bar scroll and drop down for easier use.
+
+4. What challenges did we encounter
+Time management as we found we did not have as much time as we had planned to work on the project.
