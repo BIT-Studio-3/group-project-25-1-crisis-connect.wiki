@@ -84,3 +84,19 @@ our real world client meeting
 
 4. What challenges did we encounter
 * Time management as we found we did not have as much time as we had planned to work on the project.
+
+05 May 2025
+
+1. What was the goal of the sprint?
+* The goal of this sprint was to refactor the code.
+* Polish the styling to represent tot the client .
+* Make sure there is no broken code or bugs.
+2. What have we not completed this sprint?
+* Refactoring of the earthquake code 
+3. What has been done?
+* Polished the website displayed and the code
+* Redesigned the contact page
+* Changed the home page(Temporary)
+4. What challenges did we encounter?
+* Time management 
+* Short Sprint
