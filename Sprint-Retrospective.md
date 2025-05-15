@@ -79,10 +79,15 @@ improved a little overall.
 16/05/2025
 
 > **What went well in the Sprint?**
-* 
+* Everyone achieved the goals set out at the start of the sprint.
+* Our story points were bang on this week.
+* We improved the map.
 
 > **What could be improved?**
-* 
+* Debugging errors.
+* Not coding when tired(makes errors).
 
 > **What will we commit to improve in the next Sprint ?**
-* 
+* Not working when we are tired.
+* Changes to our stand up meeting schedule.
+* Improving our debugging skills.
