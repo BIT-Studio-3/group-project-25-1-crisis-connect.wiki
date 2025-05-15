@@ -106,10 +106,14 @@ our real world client meeting
 1. What was the goal of the sprint?
 * Achieving our story point goals.
 * Api's and front end task cards.
-* 
+
 2. What have we not completed this sprint?
-* 
+* The api's were not merged into staging(had errors).
+
 3. What has been done?
-* 
+* Api's are more secure than before.
+* Task_cards page and ticket creation ready for api. 
+
 4. What challenges did we encounter?
-* 
+* Page layout on the task cards.
+* Api errors.
