@@ -91,3 +91,4 @@ improved a little overall.
 * Not working when we are tired.
 * Changes to our stand up meeting schedule.
 * Improving our debugging skills.
+* Change our website design layout. 
