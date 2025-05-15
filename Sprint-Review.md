@@ -104,6 +104,8 @@ our real world client meeting
 16/05/2025
 
 1. What was the goal of the sprint?
+* Achieving our story point goals.
+* Api's and front end task cards.
 * 
 2. What have we not completed this sprint?
 * 
