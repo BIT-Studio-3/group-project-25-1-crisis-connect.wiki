@@ -75,3 +75,14 @@ improved a little overall.
 
 > **What will we commit to improve in the next Sprint ?**
 * Communication (Discord Presence), Time management, opening pull requests when we start the task.
+
+16/05/2025
+
+> **What went well in the Sprint?**
+* 
+
+> **What could be improved?**
+* 
+
+> **What will we commit to improve in the next Sprint ?**
+* 
