@@ -100,3 +100,14 @@ our real world client meeting
 4. What challenges did we encounter?
 * Time management 
 * Short Sprint
+
+16/05/2025
+
+1. What was the goal of the sprint?
+* 
+2. What have we not completed this sprint?
+* 
+3. What has been done?
+* 
+4. What challenges did we encounter?
+* 
