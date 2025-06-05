@@ -117,3 +117,22 @@ our real world client meeting
 4. What challenges did we encounter?
 * Page layout on the task cards.
 * Api errors.
+
+06/06/2025
+
+1. What was the goal of the sprint?
+* Achieving our story point goals.
+* Api's and front end task cards.
+
+2. What have we not completed this sprint?
+* Login page 
+
+3. What has been done?
+* Task API
+* User API
+* Style change
+* Task Allocation cards
+
+4. What challenges did we encounter?
+* Api errors.
+* time management
