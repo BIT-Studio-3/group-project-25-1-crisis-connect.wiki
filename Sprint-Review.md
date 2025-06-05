@@ -8,11 +8,11 @@ Svelte 5 migration.
 * Is too big of a task to be done in 2 weeks and may cause multiple conflicts and errors in the project.
 
 3. What has been done?
-* Fixed Road Condition Api issue.
+* Fixed Road Condition API issue.
 * Made the website live.
 * Contact feature.
 * Fixed Nav problem.
-* fixed weather reports Api error.
+* fixed weather reports API error.
 
 
 **21 March 2025**
@@ -74,7 +74,7 @@ What challenges did we encounter
 our real world client meeting 
 
 2. What have we not completed this sprint
-* Ran into a bug with login api that needed a teachers help on but couldn't get over holidays.
+* Ran into a bug with login API that needed a teachers help on but couldn't get over holidays.
 * Most of the issues are not fully completed as we were all busy over the holidays.
 
 3. What has been done?
@@ -105,34 +105,34 @@ our real world client meeting
 
 1. What was the goal of the sprint?
 * Achieving our story point goals.
-* Api's and front end task cards.
+* API's and front end task cards.
 
 2. What have we not completed this sprint?
-* The api's were not merged into staging(had errors).
+* The API's were not merged into staging(had errors).
 
 3. What has been done?
-* Api's are more secure than before.
-* Task_cards page and ticket creation ready for api. 
+* API's are more secure than before.
+* Task cards page and ticket creation ready for API. 
 
 4. What challenges did we encounter?
 * Page layout on the task cards.
-* Api errors.
+* API errors.
 
 06/06/2025
 
 1. What was the goal of the sprint?
 * Achieving our story point goals.
-* Api's and front end task cards.
+* API's and front end task cards.
 
 2. What have we not completed this sprint?
-* Login page 
+* Login page.
 
 3. What has been done?
-* Task API
-* User API
-* Style change
-* Task Allocation cards
+* Task API.
+* User API.
+* Style change.
+* Task Allocation cards.
 
 4. What challenges did we encounter?
-* Api errors.
-* time management
+* API errors.
+* Time management.
