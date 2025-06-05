@@ -96,15 +96,15 @@ improved a little overall.
 06/06/2025
 
 > **What went well in the Sprint?**
-*The scope for this sprint was achieved like:
-       * Task api
-       *  User Api
+* The scope for this sprint was achieved like:
+       * Task API
+       * User API
        * Style change
-       *  Task Allocation cards
+       * Task Allocation cards
 
 > **What could be improved?**
 * Conflict management
-* Using one communication channnel 
+* Using one communication channel 
 
 > **What will we commit to improve in the next Sprint ?**
-* nothing , This the last sprint 
+* Nothing , This the last sprint 
