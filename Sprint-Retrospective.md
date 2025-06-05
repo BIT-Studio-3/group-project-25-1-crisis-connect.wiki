@@ -97,10 +97,10 @@ improved a little overall.
 
 > **What went well in the Sprint?**
 * The scope for this sprint was achieved like:
-       * Task API
-       * User API
-       * Style change
-       * Task Allocation cards
+* Task API
+* User API
+* Style change
+* Task Allocation cards
 
 > **What could be improved?**
 * Conflict management
