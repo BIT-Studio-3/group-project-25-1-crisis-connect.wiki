@@ -1,10 +1,10 @@
 **7 March 2025**
 
 1. What was the goal of the sprint?
-To fix most of the errors left by the last team so that the website works properly and deploy the live site and features for contact page.
+* To fix most of the errors left by the last team so that the website works properly and deploy the live site and features for contact page.
 
 2. What removed from the sprint? Why?
-Svelte 5 migration. 
+* Svelte 5 migration. 
 * Is too big of a task to be done in 2 weeks and may cause multiple conflicts and errors in the project.
 
 3. What has been done?
@@ -49,23 +49,23 @@ How did the work align with the original scope?
 
 **4 April 2025**
 1. What was the goal of the sprint?
-* Set up backend(Damage API, Hazzard API, Login) and respective forms
-* Fixed styling for the login page with the new style sheet
-* Created the Hazard Form
-* Created the Damage report form
-* Created backend set up
-* Created Hazard API
-* Created Damage API
+* Set up backend(Damage API, Hazzard API, Login) and respective forms.
+* Fixed styling for the login page with the new style sheet.
+* Created the Hazard Form.
+* Created the Damage report form.
+* Created backend set up.
+* Created Hazard API.
+* Created Damage API.
 
 What have we not completed this sprint
-* Offline file download(technical difficulties)
-* Login API(only just learnt how to set up a login in app dev)
+* Offline file download(technical difficulties).
+* Login API(only just learnt how to set up a login in app dev).
 
 
 What challenges did we encounter
-* API errors
-* Time management(errors happened last minute)/not up to date with relevant information from app dev
-* Technical difficulties
+* API errors.
+* Time management(errors happened last minute)/not up to date with relevant information from app dev.
+* Technical difficulties.
 
 28 April 2025
 
@@ -92,14 +92,14 @@ our real world client meeting
 * Polish the styling to represent tot the client .
 * Make sure there is no broken code or bugs.
 2. What have we not completed this sprint?
-* Refactoring of the earthquake code 
+* Refactoring of the earthquake code .
 3. What has been done?
-* Polished the website displayed and the code
-* Redesigned the contact page
-* Changed the home page(Temporary)
+* Polished the website displayed and the code.
+* Redesigned the contact page.
+* Changed the home page(Temporary).
 4. What challenges did we encounter?
-* Time management 
-* Short Sprint
+* Time management.
+* Short Sprint.
 
 16/05/2025
 
