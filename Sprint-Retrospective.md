@@ -92,3 +92,19 @@ improved a little overall.
 * Changes to our stand up meeting schedule.
 * Improving our debugging skills.
 * Change our website design layout. 
+
+06/06/2025
+
+> **What went well in the Sprint?**
+*The scope for this sprint was achieved like:
+       * Task api
+       *  User Api
+       * Style change
+       *  Task Allocation cards
+
+> **What could be improved?**
+* Conflict management
+* Using one communication channnel 
+
+> **What will we commit to improve in the next Sprint ?**
+* nothing , This the last sprint 
